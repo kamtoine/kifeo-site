@@ -302,7 +302,9 @@ footer p{margin:10px 0 0;color:#ecd9e4}
 
 <script>
 
-// Offres : même serveur que l'app. Si le serveur est vide ou injoignable,
+// Offres : même serveur que l'app, visibles seulement dès le lancement du 8 février 2027.
+// Avant : liste d'attente, explication et recherche de partenaires seulement, exemple étiqueté.
+// Après le lancement, si le serveur est vide ou injoignable,
 // on garde la carte d'exemple étiquetée démonstration ci-dessus.
 const KIFEO_OFFERS_API_URL="https://api.kifeo.fr";
 const eur=n=>Number(n).toLocaleString('fr-FR',{style:'currency',currency:'EUR',minimumFractionDigits:Number.isInteger(Number(n))?0:2,maximumFractionDigits:2});
@@ -366,9 +368,14 @@ function carteOffre(o){
   card.appendChild(body);
   return card;
 }
+const LANCEMENT_OFFRES=new Date('2027-02-08T00:00:00+01:00');
 async function chargerOffres(){
   const status=document.getElementById('offers-status');
   const box=document.getElementById('offers');
+  if(Date.now()<LANCEMENT_OFFRES.getTime()){
+    status.textContent='Les vraies offres arrivent au lancement du 8 février : voici un exemple pour te montrer.';
+    return;
+  }
   try{
     const ctrl=new AbortController();const t=setTimeout(()=>ctrl.abort(),4000);
     const res=await fetch(KIFEO_OFFERS_API_URL+'/offers',{signal:ctrl.signal,headers:{accept:'application/json'}});
