@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KIFEO — Bientôt, les ventes flash locales bien-être</title>
-<meta name="description" content="KIFEO arrive bientôt : des offres bien-être et beauté négociées, en quantité limitée réelle, près de chez vous. Rejoignez la liste d'attente par région. Aucune vente pour l'instant.">
+<title>KIFEO — Ouverture le 15 janvier, ventes flash locales bien-être</title>
+<meta name="description" content="KIFEO ouvre le 15 janvier : des offres bien-être et beauté négociées, en quantité limitée réelle, près de chez vous. Rejoignez la liste d'attente par région. Aucune vente pour l'instant.">
 <link rel="canonical" href="https://kifeo.fr/">
 <meta property="og:title" content="KIFEO — Un petit kif ?">
-<meta property="og:description" content="Bientôt : ventes flash locales bien-être et beauté, prix négociés, quantité limitée réelle. Lancement en préparation, aucune vente pour l'instant.">
+<meta property="og:description" content="Ouverture le 15 janvier : ventes flash locales bien-être et beauté, prix négociés, quantité limitée réelle. Lancement en préparation, aucune vente pour l'instant.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kifeo.fr/">
 <meta property="og:image" content="https://kifeo.fr/assets/renardeau.webp">
@@ -60,6 +60,11 @@ footer{background:var(--prune);color:var(--creme);padding:28px 20px}
 footer a{color:var(--jaune)}
 footer .inner{max-width:960px;margin:0 auto}
 .legal h3{color:var(--prune);margin:20px 0 6px}
+.demo-badge{display:block;background:#b00020;color:#fff;font-weight:900;text-align:center;padding:12px;border-radius:14px;font-size:1.05rem}
+.sticky-cta{position:fixed;left:12px;right:12px;bottom:12px;z-index:12;box-shadow:0 12px 32px rgba(59,16,50,.35)}
+@media(min-width:760px){.sticky-cta{left:auto;right:24px;bottom:24px}}
+body{padding-bottom:84px}
+.local-proof{border-left:8px solid var(--jaune)}
 </style>
 </head>
 <body>
@@ -74,25 +79,25 @@ footer .inner{max-width:960px;margin:0 auto}
 <main id="contenu">
 <section class="hero">
 <div>
-<span class="badge">Bientôt — lancement en préparation</span>
+<span class="badge">Ouverture le 15 janvier</span>
 <h1>Un petit kif, près de chez vous&nbsp;?</h1>
-<p class="lead">Bien-être et beauté, prix négociés, quantité réelle. Bientôt près de chez vous.</p>
+<p class="lead">Bien-être et beauté, prix négociés, quantité réelle. Ouverture le 15 janvier, inscription à la liste d’attente dès maintenant.</p>
 <a class="btn" href="#attente">Rejoindre la liste d'attente</a>
 <p class="muted"><strong>−35&nbsp;% cœur · quantité réelle · ⏳ temps restant affiché</strong></p>
-<p class="muted">Aucune vente, aucun paiement pour l'instant. On prépare le lancement, région par région.</p>
+<p class="muted">Aucune vente, aucun paiement avant l’ouverture. On prépare le 15 janvier, région par région.</p>
 </div>
 <img src="assets/renardeau.webp" width="544" height="656" alt="Renardeau KIFEO, mascotte prune et crème avec écharpe jaune">
 </section>
 
 <section class="card offer" aria-label="Exemple de démonstration, pas encore en vente">
-<span class="badge">Démonstration — pas encore en vente</span>
+<span class="demo-badge">⚠️ DÉMONSTRATION — prix, stock et temps fictifs, pas en vente</span>
 <h2 style="margin-top:12px">Massage duo 1&nbsp;h <span class="muted">(exemple)</span></h2>
 <div class="photo" role="img" aria-label="Emplacement de la future photo de l'établissement partenaire">📷 Photo de l'établissement — à la vraie offre</div>
 <p><strong>Spa partenaire · Épinal</strong> — cabine duo, équipe bien-être. + Bonus offert&nbsp;: boisson, détente ou 10&nbsp;min en plus.</p>
 <p class="muted">⭐ Avis datés — après vrais bons utilisés. Exemple de démonstration, aucun avis réel.</p>
-<p><strong>Plus que 3&nbsp;!</strong> · ⏳ Plus que 4&nbsp;h&nbsp;58 <span class="muted">(quantité et temps fictifs, pour montrer l'écran)</span></p>
+<p><strong>Stock fictif : plus que 3&nbsp;!</strong> · ⏳ Temps fictif : plus que 4&nbsp;h&nbsp;58</p>
 <div class="bar" aria-hidden="true"><i></i></div>
-<p class="price">88&nbsp;€ <s>135&nbsp;€</s> <span class="badge">−35&nbsp;%</span></p>
+<p class="price">88&nbsp;€ <s>135&nbsp;€</s> <span class="badge">−35&nbsp;% fictif</span></p>
 <p class="muted">Prix d'exemple, inventé pour la démonstration. Rien n'est réservable ni achetable ici.</p>
 <div class="actions">
 <a class="btn" href="#attente">🧺 Kif au panier</a>
@@ -102,12 +107,12 @@ footer .inner{max-width:960px;margin:0 auto}
 </section>
 
 <section class="card" id="attente">
-<h2>Liste d'attente par région</h2>
+<h2>Liste d’attente — ouverture le 15 janvier</h2>
 <p>Choisissez votre région&nbsp;: vous ne recevrez que les offres de celle-ci, quand elles existeront vraiment.</p>
 <div class="chips" id="chips" role="group" aria-label="Région préférée"></div>
 <label for="region">Région</label>
 <select id="region">
-<option>Épinal bassin</option><option>Nancy</option><option>Vosges</option><option>Grand Est</option><option>Ailleurs en France</option>
+<option value="epinal-bassin">Épinal bassin</option><option value="nancy">Nancy</option><option value="vosges">Vosges</option><option value="grand-est">Grand Est</option><option value="ailleurs">Ailleurs en France</option>
 </select>
 <label for="email">Votre e-mail</label>
 <input id="email" type="email" autocomplete="email" placeholder="vous@exemple.fr">
@@ -115,8 +120,12 @@ footer .inner{max-width:960px;margin:0 auto}
 <input id="consent" type="checkbox">
 <span>J'accepte de recevoir par e-mail le lancement KIFEO et les offres de la région choisie. Je peux me désinscrire à tout moment par retour de mail.</span>
 </label>
+<div aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden">
+<label for="website">Ne pas remplir</label><input id="website" type="text" tabindex="-1" autocomplete="off">
+</div>
 <button class="btn" id="join" type="button">M'inscrire par e-mail</button>
-<p><small>L'inscription ouvre votre messagerie vers bonjour@kifeo.fr, avec un message déjà rédigé que vous envoyez vous-même. Rien n'est stocké sur cette page, aucun cookie de suivi. Désinscription simple par retour de mail.</small></p>
+<p id="waitlist-status" role="status" aria-live="polite"></p>
+<p><small>Inscription actuelle par e-mail : le bouton ouvre votre messagerie vers bonjour@kifeo.fr avec un message déjà rédigé à envoyer. Le formulaire direct sera activé seulement quand l’envoi et le légal seront testés. Rien n’est stocké sur cette page, aucun cookie de suivi.</small></p>
 </section>
 
 <section>
@@ -141,6 +150,12 @@ footer .inner{max-width:960px;margin:0 auto}
 <div class="step"><b>Rien ici</b><p>Change de région, on te prévient.</p></div>
 <div class="step"><b>Pas encore en vente</b><p>Pour l'instant, seule la liste d'attente est ouverte. Le paiement viendra avec les vraies offres, conditions affichées avant.</p></div>
 </div>
+</section>
+
+<section class="card local-proof">
+<h2>On commence près d’Épinal</h2>
+<p>KIFEO se construit d’abord pour Épinal et son bassin, puis les Vosges, Nancy et le Grand Est. Aucun partenaire n’est annoncé tant qu’il n’a pas signé : les vraies offres arriveront avec de vraies photos, de vraies quantités et des prix prouvables.</p>
+<p><strong>Réseaux sociaux :</strong> comptes en préparation, liens publiés ici seulement quand ils seront réels et vérifiés.</p>
 </section>
 
 <section class="card" id="partenaires">
@@ -172,25 +187,46 @@ Adresse postale et identité complète de la structure de vente&nbsp;: reste à 
 </section>
 </main>
 <footer><div class="inner">
-<p><strong>KIFEO</strong> — lancement en préparation. Pas encore de vente ni de paiement sur ce site.</p>
+<p><strong>KIFEO</strong> — ouverture le 15 janvier. Pas encore de vente ni de paiement sur ce site.</p>
 <p>Contact&nbsp;: <a href="mailto:bonjour@kifeo.fr">bonjour@kifeo.fr</a> · Partenaires&nbsp;: <a href="mailto:partenaires@kifeo.fr">partenaires@kifeo.fr</a> · Support&nbsp;: <a href="mailto:support@kifeo.fr">support@kifeo.fr</a> · <a href="#mentions">Mentions légales</a></p>
 </div></footer>
+<a class="btn sticky-cta" href="#attente">📩 Liste d’attente — 15 janvier</a>
 <script>
 const regions=["Épinal bassin","Nancy","Vosges","Grand Est","Ailleurs en France"];
+const regionIds=["epinal-bassin","nancy","vosges","grand-est","ailleurs"];
+// Liste d'attente API : laisser vide tant que le backend HTTPS n'est pas déployé
+// et validé (mentions/confidentialité + feu vert Antoine et Steven).
+// Vide = comportement actuel en production : inscription par mailto, rien stocké.
+const KIFEO_API_URL="";
 const chips=document.getElementById('chips'),sel=document.getElementById('region');
 regions.forEach((r,i)=>{
   const b=document.createElement('button');
   b.type='button';b.className='chip';b.textContent=r;
   b.setAttribute('aria-pressed',i===0?'true':'false');
-  b.onclick=()=>{sel.value=r;[...chips.children].forEach(c=>c.setAttribute('aria-pressed',c===b?'true':'false'))};
+  b.onclick=()=>{sel.value=regionIds[i];[...chips.children].forEach(c=>c.setAttribute('aria-pressed',c===b?'true':'false'))};
   chips.appendChild(b);
 });
-sel.onchange=()=>{[...chips.children].forEach(c=>c.setAttribute('aria-pressed',c.textContent===sel.value?'true':'false'))};
-document.getElementById('join').onclick=()=>{
+sel.onchange=()=>{[...chips.children].forEach((c,i)=>c.setAttribute('aria-pressed',regionIds[i]===sel.value?'true':'false'))};
+document.getElementById('join').onclick=async()=>{
+  const regionLabel=sel.options[sel.selectedIndex].textContent;
   const email=document.getElementById('email').value.trim();
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){alert('Entrez un e-mail valide.');return}
   if(!document.getElementById('consent').checked){alert('Cochez la case de consentement pour rejoindre la liste d\u2019attente.');return}
-  const subject=encodeURIComponent('KIFEO — liste d\u2019attente '+sel.value);
+  if(KIFEO_API_URL){
+    const status=document.getElementById('waitlist-status');
+    status.textContent='Inscription en cours…';
+    try{
+      const res=await fetch(KIFEO_API_URL+'/waitlist',{method:'POST',
+        headers:{'content-type':'application/json'},
+        body:JSON.stringify({email,region:sel.value,consent:true,source:'site',
+          website:document.getElementById('website').value})});
+      status.textContent=res.ok
+        ?'Presque fini : cliquez le lien de confirmation reçu par e-mail (valable 48 h).'
+        :'Inscription impossible pour le moment, réessayez ou écrivez à bonjour@kifeo.fr.';
+    }catch{status.textContent='Inscription impossible pour le moment, réessayez ou écrivez à bonjour@kifeo.fr.'}
+    return;
+  }
+  const subject=encodeURIComponent('KIFEO — liste d\u2019attente '+regionLabel);
   const body=encodeURIComponent('Bonjour,\n\nJe rejoins la liste d\u2019attente KIFEO pour la région : '+sel.value+'\nMon e-mail : '+email+'\n\nJ\u2019accepte de recevoir le lancement et les offres de cette région. Désinscription possible à tout moment par retour de mail.');
   location.href='mailto:bonjour@kifeo.fr?subject='+subject+'&body='+body;
 };
