@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KIFEO — Liste d’attente ouverte, lancement le 8 février</title>
-<meta name="description" content="KIFEO commence à Nancy et autour. Liste d’attente ouverte en Meurthe-et-Moselle, premières offres le 8 février : bien-être et beauté, prix négociés, quantité limitée. Aucune vente pour l’instant.">
+<title>KIFEO — Liste d’attente ouverte</title>
+<meta name="description" content="KIFEO commence à Nancy et autour. Liste d’attente ouverte en Meurthe-et-Moselle, premières offres quand les partenaires seront prêts : bien-être et beauté, prix négociés, quantité limitée. Aucune vente pour l’instant.">
 <link rel="canonical" href="https://kifeo.fr/">
 <meta property="og:title" content="KIFEO — Un petit kif ?">
-<meta property="og:description" content="KIFEO commence à Nancy et autour. Liste d’attente ouverte en Meurthe-et-Moselle, premières offres le 8 février : ventes flash locales bien-être et beauté, prix négociés, quantité limitée. Aucune vente pour l’instant.">
+<meta property="og:description" content="KIFEO commence à Nancy et autour. Liste d’attente ouverte en Meurthe-et-Moselle, premières offres quand les partenaires seront prêts : ventes flash locales bien-être et beauté, prix négociés, quantité limitée. Aucune vente pour l’instant.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kifeo.fr/">
 <meta property="og:image" content="https://kifeo.fr/assets/renardeau.webp">
@@ -123,6 +123,12 @@ h2{color:var(--prune);font-size:clamp(1.5rem,5.4vw,2.1rem);line-height:1.15;lett
 #waitlist-status{font-weight:700;min-height:1.4em;margin:12px 0 0}
 .wait small{color:#dcc3d4;display:block;margin-top:10px;line-height:1.5}
 
+/* ---------- Badges magasins ---------- */
+.stores{display:flex;flex-wrap:wrap;gap:20px 28px;align-items:flex-start;margin-top:4px}
+.store-badge{display:flex;flex-direction:column;gap:6px;text-decoration:none}
+.store-badge img{height:58px;width:auto;display:block}
+.store-badge .bientot{font-weight:800;color:var(--prune);font-size:.92rem}
+
 /* ---------- Drops / étapes ---------- */
 .grid{display:grid;gap:14px}
 @media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
@@ -178,16 +184,16 @@ footer p{margin:10px 0 0;color:#ecd9e4}
 <div class="hero">
 <div class="hero-in">
 <div>
-<span class="badge"><i aria-hidden="true"></i>Liste d’attente ouverte · lancement le 8 février</span>
+<span class="badge"><i aria-hidden="true"></i>Liste d’attente ouverte · Nancy et autour</span>
 <h1>Un petit <em>kif</em>, près de chez toi&nbsp;?</h1>
-<p class="lead">KIFEO commence à <strong>Nancy et autour</strong>. La liste d’attente est ouverte dans toute la Meurthe-et-Moselle. Bien-être et beauté, prix négociés, quantité limitée. Inscris-toi, on te prévient pour les premières offres du 8 février et la première offre mystère.</p>
+<p class="lead">KIFEO commence à <strong>Nancy et autour</strong>. La liste d’attente est ouverte dans toute la Meurthe-et-Moselle. Bien-être et beauté, prix négociés, quantité limitée. Inscris-toi, on te prévient dès que les partenaires seront prêts, première offre mystère comprise.</p>
 <a class="btn" href="#attente">Rejoindre la liste d'attente</a>
 <ul class="trust">
 <li>−15&nbsp;% minimum négocié</li>
 <li>Quantité réelle</li>
 <li>Temps restant affiché</li>
 </ul>
-<p class="hero-note">Aucune vente, aucun paiement avant le lancement du 8 février. D’ici là, on prépare la liste d’attente et les pros près de chez toi.</p>
+<p class="hero-note">Aucune vente, aucun paiement avant le lancement. D’ici là, on prépare la liste d’attente et les pros près de chez toi.</p>
 </div>
 <div class="mascot"><img src="assets/renardeau.webp" width="544" height="656" alt="Renardeau KIFEO, mascotte prune et crème avec écharpe jaune"></div>
 </div>
@@ -222,7 +228,7 @@ footer p{margin:10px 0 0;color:#ecd9e4}
 
 <section class="card wait" id="attente">
 <h2>Liste d’attente — ouverte</h2>
-<p class="sous">Les premières offres seront à Nancy et autour. La liste d’attente est ouverte dans toute la Meurthe-et-Moselle&nbsp;: choisis ta région, tu ne recevras que les offres de celle-ci, quand elles existeront vraiment. Premières offres le 8 février avec une première offre mystère, d’ici là on prépare les pros.</p>
+<p class="sous">Les premières offres seront à Nancy et autour. La liste d’attente est ouverte dans toute la Meurthe-et-Moselle&nbsp;: choisis ta région, tu ne recevras que les offres de celle-ci, quand elles existeront vraiment. Premières offres quand les partenaires seront prêts, avec une première offre mystère, d’ici là on prépare les pros.</p>
 <div class="chips" id="chips" role="group" aria-label="Région préférée"></div>
 <div class="wait-grid">
 <div>
@@ -238,7 +244,7 @@ footer p{margin:10px 0 0;color:#ecd9e4}
 </div>
 <label class="consent" for="consent">
 <input id="consent" type="checkbox">
-<span>J’accepte de recevoir par e-mail le lancement KIFEO du 8 février et les offres de la région choisie. Désinscription en un clic à tout moment.</span>
+<span>J’accepte de recevoir par e-mail le lancement KIFEO et les offres de la région choisie. Désinscription en un clic à tout moment.</span>
 </label>
 <div aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden">
 <label for="website">Ne pas remplir</label><input id="website" type="text" tabindex="-1" autocomplete="off">
@@ -246,6 +252,15 @@ footer p{margin:10px 0 0;color:#ecd9e4}
 <button class="btn" id="join" type="button">M’inscrire par e-mail</button>
 <p id="waitlist-status" role="status" aria-live="polite"></p>
 <small>Inscription actuelle par e-mail : le bouton ouvre ta messagerie vers bonjour@kifeo.fr avec un message déjà rédigé à envoyer. Rien n’est gardé sur cette page, aucun suivi.</small>
+</section>
+
+<section class="card" id="app">
+<h2>L’app KIFEO sur ton téléphone</h2>
+<p class="sous">L’app KIFEO est déjà sur Google Play&nbsp;: la liste d’attente y est ouverte, comme ici. Sur iPhone, elle arrive bientôt.</p>
+<div class="stores">
+<a class="store-badge" href="https://play.google.com/store/apps/details?id=fr.kifeo.app&amp;hl=fr&amp;gl=FR" target="_blank" rel="noopener" aria-label="Ouvrir la fiche KIFEO sur Google Play"><img src="assets/badge-google-play.png" alt="Disponible sur Google Play" width="646" height="250"></a>
+<span class="store-badge" aria-label="KIFEO bientôt sur l’App Store"><img src="assets/badge-app-store.svg" alt="Télécharger sur l’App Store — bientôt disponible" width="127" height="40"><span class="bientot">Bientôt sur l’App Store</span></span>
+</div>
 </section>
 
 <section>
@@ -272,7 +287,7 @@ footer p{margin:10px 0 0;color:#ecd9e4}
 
 <section class="card proof">
 <h2>On commence à Nancy et autour</h2>
-<p>Les premières offres KIFEO seront à Nancy et dans les communes autour. La liste d’attente est ouverte dans toute la Meurthe-et-Moselle, et on élargira ensuite, sans date ni partenaire promis pour l’instant. Aucun pro n’est annoncé tant qu’il n’a pas donné son accord&nbsp;: les vraies offres arriveront avec de vraies photos, de vraies quantités et des prix prouvables. La première offre reste mystère jusqu’au 8 février.</p>
+<p>Les premières offres KIFEO seront à Nancy et dans les communes autour. La liste d’attente est ouverte dans toute la Meurthe-et-Moselle, et on élargira ensuite, sans date ni partenaire promis pour l’instant. Aucun pro n’est annoncé tant qu’il n’a pas donné son accord&nbsp;: les vraies offres arriveront avec de vraies photos, de vraies quantités et des prix prouvables. La première offre reste mystère jusqu’au lancement.</p>
 <p><strong>Réseaux sociaux&nbsp;:</strong> comptes en préparation, liens publiés ici seulement quand ils seront réels et vérifiés.</p>
 </section>
 
@@ -284,7 +299,7 @@ footer p{margin:10px 0 0;color:#ecd9e4}
 
 <section>
 <h2>Questions fréquentes</h2>
-<details><summary>Peut-on déjà acheter&nbsp;?</summary><p>Non. Aucune vente, aucun paiement pour l’instant. Liste d’attente ouverte, vrai lancement le 8 février.</p></details>
+<details><summary>Peut-on déjà acheter&nbsp;?</summary><p>Non. Aucune vente, aucun paiement pour l’instant. Liste d’attente ouverte, lancement quand les partenaires seront prêts.</p></details>
 <details><summary>Quelles régions d’abord&nbsp;?</summary><p>D’abord Nancy et autour pour les premières offres. La liste d’attente est ouverte dans toute la Meurthe-et-Moselle. On élargira ensuite selon les pros qui nous rejoignent. Aucun partenaire n’est promis avant son accord.</p></details>
 <details><summary>Et si une offre est épuisée&nbsp;?</summary><p>Ce kif est parti. Prochain rendez-vous lundi, mercredi ou vendredi à 19&nbsp;h&nbsp;30, et le tirage spécial le dimanche.</p></details>
 <details><summary>Une question&nbsp;?</summary><p><a href="mailto:support@kifeo.fr">support@kifeo.fr</a> · <a href="mailto:bonjour@kifeo.fr">bonjour@kifeo.fr</a></p></details>
@@ -294,15 +309,15 @@ footer p{margin:10px 0 0;color:#ecd9e4}
 
 <footer><div class="inner">
 <span class="logo">KIFEO<span>.</span></span>
-<p>Liste d’attente ouverte, lancement le 8 février. Pas encore de vente ni de paiement sur ce site.</p>
+<p>Liste d’attente ouverte. Pas encore de vente ni de paiement sur ce site.</p>
 <p>Contact&nbsp;: <a href="mailto:bonjour@kifeo.fr">bonjour@kifeo.fr</a> · Partenaires&nbsp;: <a href="mailto:partenaires@kifeo.fr">partenaires@kifeo.fr</a> · Support&nbsp;: <a href="mailto:support@kifeo.fr">support@kifeo.fr</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a></p>
 </div></footer>
 
-<a class="btn sticky-cta" href="#attente">📩 Liste d’attente — 8 février</a>
+<a class="btn sticky-cta" href="#attente">📩 Je rejoins la liste</a>
 
 <script>
 
-// Offres : même serveur que l'app, visibles seulement dès le lancement du 8 février 2027.
+// Offres : même serveur que l'app, visibles seulement dès le lancement.
 // Avant : liste d'attente, explication et recherche de partenaires seulement, exemple étiqueté.
 // Après le lancement, si le serveur est vide ou injoignable,
 // on garde la carte d'exemple étiquetée démonstration ci-dessus.
@@ -347,7 +362,7 @@ function carteOffre(o){
   row.appendChild(el('span','price',eur(prix)));
   if(ref>prix){const sEl=el('s',null,eur(ref));row.appendChild(sEl);row.appendChild(el('span','off','−'+pct+' %'));}
   body.appendChild(row);
-  body.appendChild(el('p','fictif',fictif?'Prix d’exemple pour te montrer. Rien n’est achetable ici.':'Quantité réelle, prix négocié. Vente dès le lancement du 8 février.'));
+  body.appendChild(el('p','fictif',fictif?'Prix d’exemple pour te montrer. Rien n’est achetable ici.':'Quantité réelle, prix négocié. Vente dès le lancement.'));
   const actions=el('div','actions');
   const kif=el('a','btn','🧺 Kif au panier');kif.href='#attente';
   const more=el('button','btn more','En savoir plus');more.type='button';more.setAttribute('aria-expanded','false');
@@ -373,7 +388,7 @@ async function chargerOffres(){
   const status=document.getElementById('offers-status');
   const box=document.getElementById('offers');
   if(Date.now()<LANCEMENT_OFFRES.getTime()){
-    status.textContent='Les vraies offres arrivent au lancement du 8 février : voici un exemple pour te montrer.';
+    status.textContent='Les vraies offres arriveront au lancement, quand les partenaires seront prêts : voici un exemple pour te montrer.';
     return;
   }
   try{
@@ -431,7 +446,7 @@ document.getElementById('join').onclick=async()=>{
     return;
   }
   const subject=encodeURIComponent('KIFEO — liste d\u2019attente '+regionLabel);
-  const body=encodeURIComponent('Bonjour,\n\nJe rejoins la liste d\u2019attente KIFEO pour la région : '+sel.value+'\nMon e-mail : '+email+'\n\nJ\u2019accepte de recevoir le lancement du 8 février et les offres de cette région. Désinscription possible à tout moment par retour de mail.');
+  const body=encodeURIComponent('Bonjour,\n\nJe rejoins la liste d\u2019attente KIFEO pour la région : '+sel.value+'\nMon e-mail : '+email+'\n\nJ\u2019accepte de recevoir le lancement et les offres de cette région. Désinscription possible à tout moment par retour de mail.');
   location.href='mailto:bonjour@kifeo.fr?subject='+subject+'&body='+body;
 };
 </script>
